@@ -1,6 +1,7 @@
 :root {
     --navy: #0f1b3d;
     --navy-2: #1c2b5a;
+    --sidebar-bg: #134e4a;
     --accent: #f59e0b;
     --accent-dark: #d97706;
     --paper: #f7f4ee;
@@ -32,6 +33,7 @@ a {
 
 .app-shell {
     display: flex;
+    flex-direction: row-reverse;
     min-height: 100vh;
 }
 
@@ -72,7 +74,7 @@ a {
 .sidebar {
     width: 260px;
     flex-shrink: 0;
-    background: var(--navy);
+    background: var(--sidebar-bg);
     color: #fff;
     position: sticky;
     top: 0;
@@ -1070,9 +1072,8 @@ a {
     }
 }
 
-/* navy sidebar colour all the way down on long pages */
 @media (min-width: 992px) {
     .app-shell {
-        background: linear-gradient(to right, var(--navy) 260px, transparent 260px);
+        background: linear-gradient(to left, var(--sidebar-bg) 260px, transparent 260px);
     }
 }
